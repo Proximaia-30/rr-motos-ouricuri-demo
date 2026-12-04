@@ -28,7 +28,7 @@ Demo, não é site oficial. Nada foi enviado à loja.
 - Não se aplica: projeto definido como galeria de imagens (PASSO 4 do fluxo); a rolagem troca os 4 ângulos da Bros 160 gerados no Flow.
 
 ## SEO/OG
-- noindex, canonical, OG próprio (img/og.jpg 1200x630), schema MotorcycleDealer (JSON-LD), WebP + lazy loading abaixo da dobra, banner LGPD, rodapé "Demo criada pela Próxima IA".
+- noindex, canonical, OG próprio (img/og.jpg 1200x630), schema MotorcycleDealer (JSON-LD), WebP + lazy loading abaixo da dobra, banner LGPD, rodapé "Demo feita pela Próxima IA".
 
 ## Publicação
 - GitHub Pages do repo Proximaia-30/rr-motos-ouricuri-demo (branch main): https://proximaia-30.github.io/rr-motos-ouricuri-demo/
